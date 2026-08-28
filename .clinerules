@@ -1,0 +1,2 @@
+# Import the Google Agents CLI instruction packs
+include: ~/.agents/skills/google-agents-cli-*
